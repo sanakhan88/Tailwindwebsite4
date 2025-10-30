@@ -1,0 +1,808 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Car</title>
+      <link href="/src/output.css" rel="stylesheet">
+
+</head>
+<body>
+  <header>
+    <h3 class="text-center bg-white p-3.5">Introducing flexible and affordable monthly rentals</h3>
+  <div class="container mx-auto flex flex-wrap p-5 flex-col md:flex-row items-center">
+    <a class="flex title-font font-medium items-center text-gray-900 mb-4 md:mb-0">
+      <span class=" bg-black p-2 text-2xl text-white">TURO</span>
+    </a>
+    
+    <nav class="md:ml-auto flex flex-wrap items-center text-base justify-center">
+    </nav>
+    <button class="inline-flex items-center bg-gray-100 border-0 py-1 px-3 focus:outline-none hover:bg-gray-200 rounded text-base mt-4 md:mt-0 border-1">Why choose Turo
+    </button>
+        <button type="button" role="button" aria-label="open menu" aria-haspopup="true" data-toggle="true" class="seo-pages-of6uyl e1248agp0"><div aria-label="Menu" class="seo-pages-b5h863 ee97rp70"><svg class="seo-pages-m90ygk" data-testid="IconHamburgerMenu24" fill="none" height="24" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M19.15 6.85H4.85a.76.76 0 0 1-.75-.75c0-.41.34-.75.75-.75h14.3c.41 0 .75.34.75.75s-.34.75-.75.75m0 5.76H4.85a.76.76 0 0 1-.75-.75c0-.41.34-.75.75-.75h14.3c.41 0 .75.34.75.75s-.34.75-.75.75m0 6.01H4.85a.76.76 0 0 1-.75-.75c0-.41.34-.75.75-.75h14.3c.41 0 .75.34.75.75s-.34.75-.75.75" fill="#121214"></path></svg><svg class="seo-pages-m90ygk" data-testid="IconAvatar224" fill="none" height="24" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path clip-rule="evenodd" d="M5.368 18.847a9.57 9.57 0 0 0 6.592 2.624 9.57 9.57 0 0 0 6.488-2.527c-2.387-3.465-6.419-3.5-6.485-3.5a4.957 4.957 0 0 1-4.954-4.951 4.957 4.957 0 0 1 4.95-4.951 4.956 4.956 0 0 1 4.193 7.587.625.625 0 0 1-1.058-.666 3.705 3.705 0 0 0-3.134-5.671 3.705 3.705 0 0 0-3.701 3.701 3.705 3.705 0 0 0 3.7 3.701c.183-.022 4.597.018 7.369 3.83a9.57 9.57 0 0 0 2.242-6.164c0-5.298-4.311-9.61-9.61-9.61s-9.61 4.312-9.61 9.61c0 2.292.807 4.4 2.151 6.054.887-1.178 2.042-1.989 2.909-2.483a.625.625 0 0 1 .62 1.085c-.807.459-1.892 1.225-2.662 2.33m14.38.575a.6.6 0 0 1-.104.106 10.83 10.83 0 0 1-7.684 3.193c-5.988 0-10.86-4.872-10.86-10.861C1.1 5.872 5.972 1 11.96 1s10.86 4.872 10.86 10.86c0 2.937-1.172 5.605-3.072 7.562" fill="#121214" fill-rule="evenodd"></path></svg></div></button>
+    </button>
+  </div>
+</header>
+<section class="relative w-full h-[60vh] sm:h-[70vh] lg:h-[80vh]">
+  <!-- Banner Image -->
+  <img 
+    src="https://i.ytimg.com/vi/dEOAsQ5T8R8/sddefault.jpg" 
+    alt="Banner" 
+    class="w-full h-full object-cover p-20 "
+  >
+  <!-- Text Over Image -->
+  <div class="absolute inset-0 flex flex-col items-center justify-center text-center px-4">
+    
+
+
+    <h1 class="text-2xl sm:text-4xl font-bold text-white">
+     Skip the rental car counter
+    </h1>
+    <p class="mt-4 text-lg sm:text-xl text-white max-w-2xl">
+      Rent just about any car, just about anywhere
+
+    </p>
+    <br>
+    <form class="max-w-lg mx-auto">
+    <div class="flex">
+        <label for="search-dropdown" class="mb-2 text-sm font-medium text-gray-900 sr-only dark:text-white">Your Email</label>
+        <button id="dropdown-button" data-dropdown-toggle="dropdown" class="shrink-0 z-10 inline-flex items-center py-2.5 px-4 text-sm font-medium text-center text-gray-900 bg-gray-100 border border-gray-300 rounded-s-lg hover:bg-gray-200 focus:ring-4 focus:outline-none focus:ring-gray-100 dark:bg-gray-700 dark:hover:bg-gray-600 dark:focus:ring-gray-700 dark:text-white dark:border-gray-600" type="button">All categories <svg class="w-2.5 h-2.5 ms-2.5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 10 6">
+    <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m1 1 4 4 4-4"/>
+  </svg></button>
+        <div id="dropdown" class="z-10 hidden bg-white divide-y divide-gray-100 rounded-lg shadow-sm w-44 dark:bg-gray-700">
+            <ul class="py-2 text-sm text-gray-700 dark:text-gray-200" aria-labelledby="dropdown-button">
+            <li>
+                <button type="button" class="inline-flex w-full px-4 py-2 hover:bg-gray-100 dark:hover:bg-gray-600 dark:hover:text-white">Mockups</button>
+            </li>
+            <li>
+                <button type="button" class="inline-flex w-full px-4 py-2 hover:bg-gray-100 dark:hover:bg-gray-600 dark:hover:text-white">Templates</button>
+            </li>
+            <li>
+                <button type="button" class="inline-flex w-full px-4 py-2 hover:bg-gray-100 dark:hover:bg-gray-600 dark:hover:text-white">Design</button>
+            </li>
+            <li>
+                <button type="button" class="inline-flex w-full px-4 py-2 hover:bg-gray-100 dark:hover:bg-gray-600 dark:hover:text-white">Logos</button>
+            </li>
+            </ul>
+        </div>
+        <div class="relative w-full">
+            <input type="search" id="search-dropdown" class="block p-2.5 w-full z-20 text-sm text-gray-900 bg-gray-50 rounded-e-lg border-s-gray-50 border-s-2 border border-gray-300 focus:ring-blue-500 focus:border-blue-500 dark:bg-gray-700 dark:border-s-gray-700  dark:border-gray-600 dark:placeholder-gray-400 dark:text-white dark:focus:border-blue-500" placeholder="Search Mockups, Logos, Design Templates..." required />
+            <button type="submit" class="absolute top-0 end-0 p-2.5 text-sm font-medium h-full text-white bg-blue-700 rounded-e-lg border border-blue-700 hover:bg-blue-800 focus:ring-4 focus:outline-none focus:ring-blue-300 dark:bg-blue-600 dark:hover:bg-blue-700 dark:focus:ring-blue-800">
+                <svg class="w-4 h-4" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 20 20">
+                    <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m19 19-4-4m0-7A7 7 0 1 1 1 8a7 7 0 0 1 14 0Z"/>
+                </svg>
+                <span class="sr-only">Search</span>
+            </button>
+        </div>
+    </div>
+</form>
+    <button class="mt-6 bg-white hover:bg-gray-300 text-black px-6 py-3 rounded-lg text-base sm:text-lg font-semibold">
+      Get to Know Turo
+    </button>
+  </div>
+</section>
+
+<br><br>
+<br><br>
+
+<section class="text-gray-600 body-font">
+    <h1 class="text-4xl">Luxury car rental at Miami (MIA) airport</h1>
+  <div class="container px-5 py-24 mx-auto">
+    <div class="flex flex-wrap -m-4">
+      <div class="lg:w-1/4 md:w-1/2 p-4 w-full">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="" class="object-cover object-center w-full h-full block" src="https://images.turo.com/media/vehicle/images/-bd71iv1SJCXf8JsnAaI5Q.291x156.heic">
+        </a>
+        <div class="mt-4">
+          <h3 class="text-gray-500 text-xs tracking-widest title-font mb-1">Acura MDX 2026
+
+</h3>
+          <h2 class="text-gray-900 title-font text-lg font-medium">New listing</h2>
+          <p class="mt-1">$16.00</p>
+        </div>
+      </div>
+      <div class="lg:w-1/4 md:w-1/2 p-4 w-full">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="ecommerce" class="object-cover object-center w-full h-full block" src="https://images.turo.com/media/vehicle/images/Mc8wX7ICSmCuz7593BIbkQ.291x156.jpg">
+        </a>
+        <div class="mt-4">
+          <h3 class="text-gray-500 text-xs tracking-widest title-font mb-1">CATEGORY</h3>
+          <h2 class="text-gray-900 title-font text-lg font-medium">Shooting Stars</h2>
+          <p class="mt-1">$21.15</p>
+        </div>
+      </div>
+      <div class="lg:w-1/4 md:w-1/2 p-4 w-full">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="ecommerce" class="object-cover object-center w-full h-full block" src="https://images.turo.com/media/vehicle/images/cnGquTdFSqWf7S5hGfoWGA.291x156.jpg">
+        </a>
+        <div class="mt-4">
+          <h3 class="text-gray-500 text-xs tracking-widest title-font mb-1">Tesla Model Y 2025</h3>
+          <h2 class="text-gray-900 title-font text-lg font-medium">Neptune</h2>
+          <p class="mt-1">$12.00</p>
+        </div>
+      </div>
+      <div class="lg:w-1/4 md:w-1/2 p-4 w-full">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="ecommerce" class="object-cover object-center w-full h-full block" src="https://images.turo.com/media/vehicle/images/l3C3vd8hT1OiEvqhq5CArg.291x156.heic">
+        </a>
+        <div class="mt-4">
+          <h3 class="text-gray-500 text-xs tracking-widest title-font mb-1">Jeep Wagoneer 2025</h3>
+          <h2 class="text-gray-900 title-font text-lg font-medium">The 400 Blows</h2>
+          <p class="mt-1">$18.40</p>
+        </div>
+      </div>
+      <div class="lg:w-1/4 md:w-1/2 p-4 w-full">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="ecommerce" class="object-cover object-center w-full h-full block" src="https://images.turo.com/media/vehicle/images/ty-0PmERSTClCwDkolhvcw.291x156.heic">
+        </a>
+        <div class="mt-4">
+          <h3 class="text-gray-500 text-xs tracking-widest title-font mb-1">Subaru Crosstrek 2024</h3>
+          <h2 class="text-gray-900 title-font text-lg font-medium">The Catalyzer</h2>
+          <p class="mt-1">$16.00</p>
+        </div>
+      </div>
+      <div class="lg:w-1/4 md:w-1/2 p-4 w-full">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="ecommerce" class="object-cover object-center w-full h-full block" src="https://images.turo.com/media/vehicle/images/SDHnxheRTF-AH0BmXPpKkg.291x156.jpg">
+        </a>
+        <div class="mt-4">
+          <h3 class="text-gray-500 text-xs tracking-widest title-font mb-1">Toyota Corolla 2025</h3>
+          <h2 class="text-gray-900 title-font text-lg font-medium">Shooting Stars</h2>
+          <p class="mt-1">$21.15</p>
+        </div>
+      </div>
+      <div class="lg:w-1/4 md:w-1/2 p-4 w-full">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="ecommerce" class="object-cover object-center w-full h-full block" src="https://images.turo.com/media/vehicle/images/9LlLl1XURgu303IWMsVx7w.291x156.jpg">
+        </a>
+        <div class="mt-4">
+          <h3 class="text-gray-500 text-xs tracking-widest title-font mb-1">Hyundai Kona 2024</h3>
+          <h2 class="text-gray-900 title-font text-lg font-medium">Neptune</h2>
+          <p class="mt-1">$12.00</p>
+        </div>
+      </div>
+      <div class="lg:w-1/4 md:w-1/2 p-4 w-full">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="ecommerce" class="object-cover object-center w-full h-full block" src="https://images.turo.com/media/vehicle/images/GQXRBvL9S-qtrWsemh-fpQ.291x156.jpg">
+        </a>
+        <div class="mt-4">
+          <h3 class="text-gray-500 text-xs tracking-widest title-font mb-1">Toyota Corolla 2025</h3>
+          <h2 class="text-gray-900 title-font text-lg font-medium">The 400 Blows</h2>
+          <p class="mt-1">$18.40</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="text-gray-600 body-font">
+    <h2 class="text-4xl">Monthly affordable car rentals in Denver</h2>
+  <div class="container px-5 py-24 mx-auto">
+    <div class="flex flex-wrap -m-4">
+      <div class="lg:w-1/4 md:w-1/2 p-4 w-full">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="" class="object-cover object-center w-full h-full block" src="https://images.turo.com/media/vehicle/images/fJ2yxg7-QGG_G5yxtXpSYg.291x156.jpg">
+        </a>
+        <div class="mt-4">
+          <h3 class="text-gray-500 text-xs tracking-widest title-font mb-1">Tesla Model 3 2019
+</h3>
+          <h2 class="text-gray-900 title-font text-lg font-medium">New listing</h2>
+          <p class="mt-1">$16.00</p>
+        </div>
+      </div>
+      <div class="lg:w-1/4 md:w-1/2 p-4 w-full">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="ecommerce" class="object-cover object-center w-full h-full block" src="https://images.turo.com/media/vehicle/images/n7BuAjOQRrmXeAjfCiKFOQ.291x156.jpg">
+        </a>
+        <div class="mt-4">
+          <h3 class="text-gray-500 text-xs tracking-widest title-font mb-1">Ram ProMaster City Cargo 2022</h3>
+          <h2 class="text-gray-900 title-font text-lg font-medium">Shooting Stars</h2>
+          <p class="mt-1">$21.15</p>
+        </div>
+      </div>
+      <div class="lg:w-1/4 md:w-1/2 p-4 w-full">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="ecommerce" class="object-cover object-center w-full h-full block" src="https://images.turo.com/media/vehicle/images/A0uGdXQMT8GEXtEZ6qKfkQ.291x156.heic">
+        </a>
+        <div class="mt-4">
+          <h3 class="text-gray-500 text-xs tracking-widest title-font mb-1">Tesla Model Y 2025</h3>
+          <h2 class="text-gray-900 title-font text-lg font-medium">Neptune</h2>
+          <p class="mt-1">$12.00</p>
+        </div>
+      </div>
+      <div class="lg:w-1/4 md:w-1/2 p-4 w-full">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="ecommerce" class="object-cover object-center w-full h-full block" src="https://images.turo.com/media/vehicle/images/colaw5WGTJa_f2bECA2mzA.291x156.jpg">
+        </a>
+        <div class="mt-4">
+          <h3 class="text-gray-500 text-xs tracking-widest title-font mb-1">Jeep Wagoneer 2025</h3>
+          <h2 class="text-gray-900 title-font text-lg font-medium">The 400 Blows</h2>
+          <p class="mt-1">$18.40</p>
+        </div>
+      </div>
+      <div class="lg:w-1/4 md:w-1/2 p-4 w-full">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="ecommerce" class="object-cover object-center w-full h-full block" src="https://images.turo.com/media/vehicle/images/ty-0PmERSTClCwDkolhvcw.291x156.heic">
+        </a>
+        <div class="mt-4">
+          <h3 class="text-gray-500 text-xs tracking-widest title-font mb-1">Tesla Model 3 2024</h3>
+          <h2 class="text-gray-900 title-font text-lg font-medium">The Catalyzer</h2>
+          <p class="mt-1">$16.00</p>
+        </div>
+      </div>
+      <div class="lg:w-1/4 md:w-1/2 p-4 w-full">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="ecommerce" class="object-cover object-center w-full h-full block" src="https://images.turo.com/media/vehicle/images/SDHnxheRTF-AH0BmXPpKkg.291x156.jpg">
+        </a>
+        <div class="mt-4">
+          <h3 class="text-gray-500 text-xs tracking-widest title-font mb-1">Tesla Model 3 2024</h3>
+          <h2 class="text-gray-900 title-font text-lg font-medium">Shooting Stars</h2>
+          <p class="mt-1">$21.15</p>
+        </div>
+      </div>
+      <div class="lg:w-1/4 md:w-1/2 p-4 w-full">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="ecommerce" class="object-cover object-center w-full h-full block" src="https://images.turo.com/media/vehicle/images/9LlLl1XURgu303IWMsVx7w.291x156.jpg">
+        </a>
+        <div class="mt-4">
+          <h3 class="text-gray-500 text-xs tracking-widest title-font mb-1">Hyundai Kona 2024</h3>
+          <h2 class="text-gray-900 title-font text-lg font-medium">Neptune</h2>
+          <p class="mt-1">$12.00</p>
+        </div>
+      </div>
+      <div class="lg:w-1/4 md:w-1/2 p-4 w-full">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="ecommerce" class="object-cover object-center w-full h-full block" src="https://images.turo.com/media/vehicle/images/GQXRBvL9S-qtrWsemh-fpQ.291x156.jpg">
+        </a>
+        <div class="mt-4">
+          <h3 class="text-gray-500 text-xs tracking-widest title-font mb-1">Toyota Corolla 2025</h3>
+          <h2 class="text-gray-900 title-font text-lg font-medium">The 400 Blows</h2>
+          <p class="mt-1">$18.40</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="text-gray-600 body-font">
+    <h1 class="text-4xl">Luxury car rental at Miami (MIA) airport</h1>
+  <div class="container px-5 py-24 mx-auto">
+    <div class="flex flex-wrap -m-4">
+      <div class="lg:w-1/4 md:w-1/2 p-4 w-full">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="" class="object-cover object-center w-full h-full block" src="https://images.turo.com/media/vehicle/images/-bd71iv1SJCXf8JsnAaI5Q.291x156.heic">
+        </a>
+        <div class="mt-4">
+          <h3 class="text-gray-500 text-xs tracking-widest title-font mb-1">Acura MDX 2026
+
+</h3>
+          <h2 class="text-gray-900 title-font text-lg font-medium">New listing</h2>
+          <p class="mt-1">$16.00</p>
+        </div>
+      </div>
+      <div class="lg:w-1/4 md:w-1/2 p-4 w-full">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="ecommerce" class="object-cover object-center w-full h-full block" src="https://images.turo.com/media/vehicle/images/Mc8wX7ICSmCuz7593BIbkQ.291x156.jpg">
+        </a>
+        <div class="mt-4">
+          <h3 class="text-gray-500 text-xs tracking-widest title-font mb-1">CATEGORY</h3>
+          <h2 class="text-gray-900 title-font text-lg font-medium">Shooting Stars</h2>
+          <p class="mt-1">$21.15</p>
+        </div>
+      </div>
+      <div class="lg:w-1/4 md:w-1/2 p-4 w-full">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="ecommerce" class="object-cover object-center w-full h-full block" src="https://images.turo.com/media/vehicle/images/cnGquTdFSqWf7S5hGfoWGA.291x156.jpg">
+        </a>
+        <div class="mt-4">
+          <h3 class="text-gray-500 text-xs tracking-widest title-font mb-1">Tesla Model Y 2025</h3>
+          <h2 class="text-gray-900 title-font text-lg font-medium">Neptune</h2>
+          <p class="mt-1">$12.00</p>
+        </div>
+      </div>
+      <div class="lg:w-1/4 md:w-1/2 p-4 w-full">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="ecommerce" class="object-cover object-center w-full h-full block" src="https://images.turo.com/media/vehicle/images/l3C3vd8hT1OiEvqhq5CArg.291x156.heic">
+        </a>
+        <div class="mt-4">
+          <h3 class="text-gray-500 text-xs tracking-widest title-font mb-1">Jeep Wagoneer 2025</h3>
+          <h2 class="text-gray-900 title-font text-lg font-medium">The 400 Blows</h2>
+          <p class="mt-1">$18.40</p>
+        </div>
+      </div>
+      <div class="lg:w-1/4 md:w-1/2 p-4 w-full">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="ecommerce" class="object-cover object-center w-full h-full block" src="https://images.turo.com/media/vehicle/images/ty-0PmERSTClCwDkolhvcw.291x156.heic">
+        </a>
+        <div class="mt-4">
+          <h3 class="text-gray-500 text-xs tracking-widest title-font mb-1">Subaru Crosstrek 2024</h3>
+          <h2 class="text-gray-900 title-font text-lg font-medium">The Catalyzer</h2>
+          <p class="mt-1">$16.00</p>
+        </div>
+      </div>
+      <div class="lg:w-1/4 md:w-1/2 p-4 w-full">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="" class="object-cover object-center w-full h-full block" src="https://images.turo.com/media/vehicle/images/SDHnxheRTF-AH0BmXPpKkg.291x156.jpg">
+        </a>
+        <div class="mt-4">
+          <h3 class="text-gray-500 text-xs tracking-widest title-font mb-1">Toyota Corolla 2025</h3>
+          <h2 class="text-gray-900 title-font text-lg font-medium">Shooting Stars</h2>
+          <p class="mt-1">$21.15</p>
+        </div>
+      </div>
+      <div class="lg:w-1/4 md:w-1/2 p-4 w-full">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="" class="object-cover object-center w-full h-full block" src="https://images.turo.com/media/vehicle/images/9LlLl1XURgu303IWMsVx7w.291x156.jpg">
+        </a>
+        <div class="mt-4">
+          <h3 class="text-gray-500 text-xs tracking-widest title-font mb-1">Hyundai Kona 2024</h3>
+          <h2 class="text-gray-900 title-font text-lg font-medium">Neptune</h2>
+          <p class="mt-1">$12.00</p>
+        </div>
+      </div>
+      <div class="lg:w-1/4 md:w-1/2 p-4 w-full">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="" class="object-cover object-center w-full h-full block" src="https://images.turo.com/media/vehicle/images/GQXRBvL9S-qtrWsemh-fpQ.291x156.jpg">
+        </a>
+        <div class="mt-4">
+          <h3 class="text-gray-500 text-xs tracking-widest title-font mb-1">Toyota Corolla 2025</h3>
+          <h2 class="text-gray-900 title-font text-lg font-medium">The 400 Blows</h2>
+          <p class="mt-1">$18.40</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="text-gray-600 body-font">
+    <h2 class="text-4xl">Monthly affordable car rentals in Denver</h2>
+  <div class="container px-5 py-24 mx-auto">
+    <div class="flex flex-wrap -m-4">
+      <div class="lg:w-1/4 md:w-1/2 p-4 w-full">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="" class="object-cover object-center w-full h-full block" src="https://images.turo.com/media/vehicle/images/fJ2yxg7-QGG_G5yxtXpSYg.291x156.jpg">
+        </a>
+        <div class="mt-4">
+          <h3 class="text-gray-500 text-xs tracking-widest title-font mb-1">Tesla Model 3 2019
+</h3>
+          <h2 class="text-gray-900 title-font text-lg font-medium">New listing</h2>
+          <p class="mt-1">$16.00</p>
+        </div>
+      </div>
+      <div class="lg:w-1/4 md:w-1/2 p-4 w-full">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="ecommerce" class="object-cover object-center w-full h-full block" src="https://images.turo.com/media/vehicle/images/n7BuAjOQRrmXeAjfCiKFOQ.291x156.jpg">
+        </a>
+        <div class="mt-4">
+          <h3 class="text-gray-500 text-xs tracking-widest title-font mb-1">Ram ProMaster City Cargo 2022</h3>
+          <h2 class="text-gray-900 title-font text-lg font-medium">Shooting Stars</h2>
+          <p class="mt-1">$21.15</p>
+        </div>
+      </div>
+      <div class="lg:w-1/4 md:w-1/2 p-4 w-full">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="ecommerce" class="object-cover object-center w-full h-full block" src="https://images.turo.com/media/vehicle/images/A0uGdXQMT8GEXtEZ6qKfkQ.291x156.heic">
+        </a>
+        <div class="mt-4">
+          <h3 class="text-gray-500 text-xs tracking-widest title-font mb-1">Tesla Model Y 2025</h3>
+          <h2 class="text-gray-900 title-font text-lg font-medium">Neptune</h2>
+          <p class="mt-1">$12.00</p>
+        </div>
+      </div>
+      <div class="lg:w-1/4 md:w-1/2 p-4 w-full">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="ecommerce" class="object-cover object-center w-full h-full block" src="https://images.turo.com/media/vehicle/images/colaw5WGTJa_f2bECA2mzA.291x156.jpg">
+        </a>
+        <div class="mt-4">
+          <h3 class="text-gray-500 text-xs tracking-widest title-font mb-1">Jeep Wagoneer 2025</h3>
+          <h2 class="text-gray-900 title-font text-lg font-medium">The 400 Blows</h2>
+          <p class="mt-1">$18.40</p>
+        </div>
+      </div>
+      <div class="lg:w-1/4 md:w-1/2 p-4 w-full">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="ecommerce" class="object-cover object-center w-full h-full block" src="https://images.turo.com/media/vehicle/images/ty-0PmERSTClCwDkolhvcw.291x156.heic">
+        </a>
+        <div class="mt-4">
+          <h3 class="text-gray-500 text-xs tracking-widest title-font mb-1">Tesla Model 3 2024</h3>
+          <h2 class="text-gray-900 title-font text-lg font-medium">The Catalyzer</h2>
+          <p class="mt-1">$16.00</p>
+        </div>
+      </div>
+      <div class="lg:w-1/4 md:w-1/2 p-4 w-full">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="" class="object-cover object-center w-full h-full block" src="https://images.turo.com/media/vehicle/images/SDHnxheRTF-AH0BmXPpKkg.291x156.jpg">
+        </a>
+        <div class="mt-4">
+          <h3 class="text-gray-500 text-xs tracking-widest title-font mb-1">Tesla Model 3 2024</h3>
+          <h2 class="text-gray-900 title-font text-lg font-medium">Shooting Stars</h2>
+          <p class="mt-1">$21.15</p>
+        </div>
+      </div>
+      <div class="lg:w-1/4 md:w-1/2 p-4 w-full">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="ecommerce" class="object-cover object-center w-full h-full block" src="https://images.turo.com/media/vehicle/images/9LlLl1XURgu303IWMsVx7w.291x156.jpg">
+        </a>
+        <div class="mt-4">
+          <h3 class="text-gray-500 text-xs tracking-widest title-font mb-1">Hyundai Kona 2024</h3>
+          <h2 class="text-gray-900 title-font text-lg font-medium">Neptune</h2>
+          <p class="mt-1">$12.00</p>
+        </div>
+      </div>
+      <div class="lg:w-1/4 md:w-1/2 p-4 w-full">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="ecommerce" class="object-cover object-center w-full h-full block" src="https://images.turo.com/media/vehicle/images/GQXRBvL9S-qtrWsemh-fpQ.291x156.jpg">
+        </a>
+        <div class="mt-4">
+          <h3 class="text-gray-500 text-xs tracking-widest title-font mb-1">Toyota Corolla 2025</h3>
+          <h2 class="text-gray-900 title-font text-lg font-medium">The 400 Blows</h2>
+          <p class="mt-1">$18.40</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="text-gray-600 body-font">
+    <h2 class="text-4xl">SUV rental at Newark (EWR) airport</h2>
+  <div class="container px-5 py-24 mx-auto">
+    <div class="flex flex-wrap -m-4">
+      <div class="lg:w-1/4 md:w-1/2 p-4 w-full">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="" class="object-cover object-center w-full h-full block" src="https://images.turo.com/media/vehicle/images/fJ2yxg7-QGG_G5yxtXpSYg.291x156.jpg">
+        </a>
+        <div class="mt-4">
+          <h3 class="text-gray-500 text-xs tracking-widest title-font mb-1">Mitsubishi Outlander PHEV 2018
+</h3>
+          <h2 class="text-gray-900 title-font text-lg font-medium">New listing</h2>
+          <p class="mt-1">$16.00</p>
+        </div>
+      </div>
+      <div class="lg:w-1/4 md:w-1/2 p-4 w-full">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="ecommerce" class="object-cover object-center w-full h-full block" src="https://images.turo.com/media/vehicle/images/n7BuAjOQRrmXeAjfCiKFOQ.291x156.jpg">
+        </a>
+        <div class="mt-4">
+          <h3 class="text-gray-500 text-xs tracking-widest title-font mb-1">Jeep Compass 2024</h3>
+          <h2 class="text-gray-900 title-font text-lg font-medium">Shooting Stars</h2>
+          <p class="mt-1">$21.15</p>
+        </div>
+      </div>
+      <div class="lg:w-1/4 md:w-1/2 p-4 w-full">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="ecommerce" class="object-cover object-center w-full h-full block" src="https://images.turo.com/media/vehicle/images/A0uGdXQMT8GEXtEZ6qKfkQ.291x156.heic">
+        </a>
+        <div class="mt-4">
+          <h3 class="text-gray-500 text-xs tracking-widest title-font mb-1">Tesla Model Y 2025</h3>
+          <h2 class="text-gray-900 title-font text-lg font-medium">Neptune</h2>
+          <p class="mt-1">$12.00</p>
+        </div>
+      </div>
+      <div class="lg:w-1/4 md:w-1/2 p-4 w-full">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="ecommerce" class="object-cover object-center w-full h-full block" src="https://images.turo.com/media/vehicle/images/colaw5WGTJa_f2bECA2mzA.291x156.jpg">
+        </a>
+        <div class="mt-4">
+          <h3 class="text-gray-500 text-xs tracking-widest title-font mb-1">Chevrolet Equinox 2022</h3>
+          <h2 class="text-gray-900 title-font text-lg font-medium">The 400 Blows</h2>
+          <p class="mt-1">$18.40</p>
+          
+        </div>
+      </div>
+      
+      </div>
+    </div>
+  </div>
+<h2 class="text-3xl">Truck rental at Miami (MIA) airport</h2>
+  <div class="container px-5 py-24 mx-auto">
+    <div class="flex flex-wrap -m-4">
+      <div class="lg:w-1/4 md:w-1/2 p-4 w-full">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="" class="object-cover object-center w-full h-full block" src="https://images.turo.com/media/vehicle/images/jruTTgK4SVyt-P6T03wekA.291x156.jpg">
+        </a>
+        <div class="mt-4">
+          <h3 class="text-gray-500 text-xs tracking-widest title-font mb-1">Ford F-150 2024 in Miami
+Ford F-150 2024
+</h3>
+          <h2 class="text-gray-900 title-font text-lg font-medium">New listing</h2>
+          <p class="mt-1">$16.00</p>
+        </div>
+      </div>
+      <div class="lg:w-1/4 md:w-1/2 p-4 w-full">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="ecommerce" class="object-cover object-center w-full h-full block" src="https://images.turo.com/media/vehicle/images/KBvrKQdASuupHpric2lyxw.291x156.heic">
+        </a>
+        <div class="mt-4">
+          <h3 class="text-gray-500 text-xs tracking-widest title-font mb-1">Honda Ridgeline 2025</h3>
+          <h2 class="text-gray-900 title-font text-lg font-medium">Shooting Stars</h2>
+          <p class="mt-1">$21.15</p>
+        </div>
+      </div>
+      <div class="lg:w-1/4 md:w-1/2 p-4 w-full">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="ecommerce" class="object-cover object-center w-full h-full block" src="https://images.turo.com/media/vehicle/images/DuIDMdVoQ-WH6_6gWVYvdg.291x156.jpg">
+        </a>
+        <div class="mt-4">
+          <h3 class="text-gray-500 text-xs tracking-widest title-font mb-1">Jeep Gladiator 2025</h3>
+          <h2 class="text-gray-900 title-font text-lg font-medium">Neptune</h2>
+          <p class="mt-1">$12.00</p>
+        </div>
+      </div>
+      <div class="lg:w-1/4 md:w-1/2 p-4 w-full">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="ecommerce" class="object-cover object-center w-full h-full block" src="https://images.turo.com/media/vehicle/images/eeO6Jc_ITP6oVd6rQlX4hw.291x156.heic">
+        </a>
+        <div class="mt-4">
+          <h3 class="text-gray-500 text-xs tracking-widest title-font mb-1">Jeep Gladiator 2025</h3>
+          <h2 class="text-gray-900 title-font text-lg font-medium">The 400 Blows</h2>
+          <p class="mt-1">$18.40</p>
+        </div>
+      </div>
+      </div>
+    </div>
+  </div>
+   <footer class="text-gray-600 body-font bg-gray-100 align-middle">
+  <div class="container px-5 py-24 mx-auto">
+    <div class="flex flex-wrap md:text-left text-center">
+      <div class="lg:w-1/6 md:w-1/2 w-full px-4">
+        <h2 class="title-font font-medium text-gray-900 ">Vehicle Types
+</h2>
+        <nav class="list-none">
+          <li>
+            <a class="text-gray-600 hover:text-gray-800 " >Car rental</a>
+          </li>
+          <li>
+            <a class="text-gray-600 hover:text-gray-800">Cargo van rental</a>
+          </li>
+          <li>
+            <a class="text-gray-600 hover:text-gray-800">Convertible car rental</a>
+          </li>
+          <li>
+            <a class="text-gray-600 hover:text-gray-800">Luxury car rental Charlotte
+</a>
+          </li>
+        </nav>
+      </div>
+      <div class="lg:w-1/6 md:w-1/2 w-full px-4">
+        <h2 class="title-font font-medium text-gray-900 tracking-widest text-sm mb-3">Makes & Models
+</h2>
+        <nav class="list-none mb-10">
+          <li>
+            <a class="text-gray-600 hover:text-gray-800">
+BMW rental</a>
+          </li>
+          <li>
+            <a class="text-gray-600 hover:text-gray-800">
+Mercedes-Benz rental</a>
+          </li>
+          <li>
+            <a class="text-gray-600 hover:text-gray-800">
+Tesla rental</a>
+          </li>
+          <li>
+            <a class="text-gray-600 hover:text-gray-800">
+Chrysler Pacifica rental</a>
+          </li>
+        </nav>
+      </div>
+      <div class="lg:w-1/6 md:w-1/2 w-full px-4">
+        <h2 class="title-font font-medium text-gray-900 tracking-widest text-sm mb-3">Airports</h2>
+        <nav class="list-none mb-10">
+          <li>
+            <a class="text-gray-600 hover:text-gray-800">Luxury car rental</a>
+          </li>
+          <li>
+            <a class="text-gray-600 hover:text-gray-800">Classic car rental</a>
+          </li>
+          <li>
+            <a class="text-gray-600 hover:text-gray-800">
+Luxury car rental Atlanta</a>
+          </li>
+          <li>
+            <a class="text-gray-600 hover:text-gray-800">Van rental Dallas</a>
+          </li>
+        </nav>
+      </div>
+      <div class="lg:w-1/6 md:w-1/2 w-full px-4">
+        <h2 class="title-font font-medium text-gray-900 tracking-widest text-sm mb-3">International Cities</h2>
+        <nav class="list-none mb-10">
+          <li>
+            <a class="text-gray-600 hover:text-gray-800">
+Truck rental</a>
+          </li>
+          <li>
+            <a class="text-gray-600 hover:text-gray-800">
+Sport car rental</a>
+          </li>
+          <li>
+            <a class="text-gray-600 hover:text-gray-800">
+Truck rental Atlanta</a>
+          </li>
+          <li>
+            <a class="text-gray-600 hover:text-gray-800">
+Luxury car rental Chicago</a>
+          </li>
+        </nav>
+      </div>
+      <div class="lg:w-1/6 md:w-1/2 w-full px-4">
+        <h2 class="title-font font-medium text-gray-900 tracking-widest text-sm mb-3">States
+</h2>
+        <nav class="list-none mb-10">
+          <li>
+            <a class="text-gray-600 hover:text-gray-800">
+Van rental</a>
+          </li>
+          <li>
+            <a class="text-gray-600 hover:text-gray-800">
+SUV rental</a>
+          </li>
+          <li>
+            <a class="text-gray-600 hover:text-gray-800">Van rental Chicago</a>
+          </li>
+          <li>
+            <a class="text-gray-600 hover:text-gray-800">Truck rental Chicago</a>
+          </li>
+        </nav>
+      </div>
+       <footer class="text-gray-600 body-font bg-gray-100 align-middle">
+  <div class="container px-5 py-24 mx-auto">
+    <div class="flex flex-wrap md:text-left text-center">
+      <div class="lg:w-1/6 md:w-1/2 w-full px-4">
+        <h2 class="title-font font-medium text-gray-900">Turo
+</h2>
+        <nav class="list-none">
+          <li>
+            <a class="text-gray-600 hover:text-gray-800 " >About</a>
+          </li>
+          <li>
+            <a class="text-gray-600 hover:text-gray-800">Team</a>
+          </li>
+          <li>
+            <a class="text-gray-600 hover:text-gray-800">Policies</a>
+          </li>
+          <li>
+            <a class="text-gray-600 hover:text-gray-800">Careers
+</a>
+          </li>
+        </nav>
+      </div>
+      <div class="lg:w-1/6 md:w-1/2 w-full px-4">
+        <h2 class="title-font font-medium text-gray-900 tracking-widest text-sm mb-3">Locations
+
+</h2>
+        <nav class="list-none mb-10">
+          <li>
+            <a class="text-gray-600 hover:text-gray-800">
+
+Team
+Policies
+Careers
+Press
+OpenRoad
+Turo shop
+
+Locations
+USA (EN)</a>
+          </li>
+          <li>
+            <a class="text-gray-600 hover:text-gray-800">
+Mercedes-Benz rental</a>
+          </li>
+          <li>
+            <a class="text-gray-600 hover:text-gray-800">
+Tesla rental</a>
+          </li>
+          <li>
+            <a class="text-gray-600 hover:text-gray-800">
+Chrysler Pacifica rental</a>
+          </li>
+        </nav>
+      </div>
+      <div class="lg:w-1/6 md:w-1/2 w-full px-4">
+        <h2 class="title-font font-medium text-gray-900 tracking-widest text-sm mb-3">Explore
+</h2>
+        <nav class="list-none mb-10">
+          <li>
+            <a class="text-gray-600 hover:text-gray-800">
+Australia (EN)
+Canada (EN)
+Canada (FR)
+France (FR)
+UK (EN)
+
+</a>
+          </li>
+          <li>
+            <a class="text-gray-600 hover:text-gray-800">Classic car rental</a>
+          </li>
+          <li>
+            <a class="text-gray-600 hover:text-gray-800">
+Luxury car rental Atlanta</a>
+          </li>
+          <li>
+            <a class="text-gray-600 hover:text-gray-800">Van rental Dallas</a>
+          </li>
+        </nav>
+      </div>
+      <div class="lg:w-1/6 md:w-1/2 w-full px-4">
+        <h2 class="title-font font-medium text-gray-900 tracking-widest text-sm mb-3">Hosting
+</h2>
+        <nav class="list-none mb-10">
+          <li>
+            <a class="text-gray-600 hover:text-gray-800">
+Hosting
+List your car
+Carculator
+All-Star Hosts
+Host tools
+Insurance & protection</a>
+          </li>
+          <li>
+            <a class="text-gray-600 hover:text-gray-800">
+Sport car rental</a>
+          </li>
+          <li>
+            <a class="text-gray-600 hover:text-gray-800">
+Truck rental Atlanta</a>
+          </li>
+          <li>
+            <a class="text-gray-600 hover:text-gray-800">
+Luxury car rental Chicago</a>
+          </li>
+        </nav>
+      </div>
+      <div class="lg:w-1/6 md:w-1/2 w-full px-4">
+        <h2 class="title-font font-medium text-gray-900 tracking-widest text-sm mb-3">States
+</h2>
+        <nav class="list-none mb-10">
+          <li>
+            <a class="text-gray-600 hover:text-gray-800">
+Van rental</a>
+          </li>
+          <li>
+            <a class="text-gray-600 hover:text-gray-800">
+SUV rental</a>
+          </li>
+          <li>
+            <a class="text-gray-600 hover:text-gray-800">Van rental Chicago</a>
+          </li>
+          <li>
+            <a class="text-gray-600 hover:text-gray-800">Truck rental Chicago</a>
+            <div class="border-t border-gray-200">
+    <div class="container px-5 py-8 flex flex-wrap mx-auto items-center">
+      <div class="flex md:flex-nowrap flex-wrap justify-center items-end md:justify-start">
+        
+       
+      <span class="inline-flex lg:ml-auto lg:mt-0 mt-6 w-full justify-center md:justify-start md:w-auto">
+        <a class="text-gray-500">
+          <svg fill="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="w-5 h-5" viewBox="0 0 24 24">
+            <path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"></path>
+          </svg>
+        </a>
+        <a class="ml-3 text-gray-500">
+          <svg fill="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="w-5 h-5" viewBox="0 0 24 24">
+            <path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"></path>
+          </svg>
+        </a>
+        <a class="ml-3 text-gray-500">
+          <svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="w-5 h-5" viewBox="0 0 24 24">
+            <rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect>
+            <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37zm1.5-4.87h.01"></path>
+          </svg>
+        </a>
+  </div>
+          <img class="size-30" src="https://d1yjjnpx0p53s8.cloudfront.net/styles/logo-thumbnail/s3/022020/app-store_google-play.jpg?27ILGodZ2NE4VzIV6r9cz_5iAnnrFp9b&itok=yQ1ktLd5" alt="img">
+
+          </li>
+        </nav>
+      </div>
+          <p class="text-center">©2025 Turo&nbsp;&nbsp;&nbsp; Terms &nbsp;&nbsp;&nbsp;   Privacy&nbsp;&nbsp;&nbsp;
+Cookie preferences&nbsp;&nbsp;&nbsp;
+Do not sell or share my personal information</p>
+
+
+</footer>
+
+
+
+
+  
+</body>
+</html>
